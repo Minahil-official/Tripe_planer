@@ -1,0 +1,26 @@
+[project]
+# Whether to enable telemetry (default: true). No personal data is collected.
+enable_telemetry = true
+
+# List of environment variables to be provided by each user to use the app.
+user_env = []
+
+# Duration (in seconds) during which the session is saved when the connection is lost
+session_timeout = 3600
+
+[UI]
+# Name of the app and chatbot.
+name = "Trip Planner"
+
+# Description of the app and chatbot. This is used for HTML tags.
+description = "Your personal travel planning assistant"
+
+# The default value for the expand messages settings.
+default_expand_messages = false
+
+# Hide the chain of thought details from the user.
+hide_cot = false
+
+# Custom theme
+[UI.theme]
+primary = "#2E7D32"  # A nice green color for travel theme 
